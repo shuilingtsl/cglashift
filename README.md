@@ -1,2 +1,2 @@
 # cglashift
-cgla people need a easy way to random the shift
+cgla people need an easy way to random the shift
